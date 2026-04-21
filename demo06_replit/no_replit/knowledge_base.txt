@@ -1,0 +1,8 @@
+Claims Processing:
+Claims are validated, assessed, and approved for payout.
+
+Underwriting:
+Risk evaluation process before issuing a policy.
+
+Fraud Detection:
+Identifying suspicious claims using rules and AI models.
