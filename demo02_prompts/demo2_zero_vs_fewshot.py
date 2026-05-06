@@ -54,6 +54,9 @@ zero_shot_messages = [
 ]
 
 
+print("\n--- Zero-shot Output ---\n")
+print(ask_llm(zero_shot_messages))
+
 # Few-shot (with examples → teaches structure + logic)
 few_shot_messages = [
     {
@@ -89,8 +92,6 @@ few_shot_messages = [
 ]
 
 
-print("\n--- Zero-shot Output ---\n")
-print(ask_llm(zero_shot_messages))
 
 print("\n--- Few-shot Output ---\n")
 print(ask_llm(few_shot_messages))

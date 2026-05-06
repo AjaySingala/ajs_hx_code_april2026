@@ -22,7 +22,8 @@ client = AzureOpenAI(
 )
 
 # Ask a question NOT present in any provided context
-question = "What is the meal allowance for employees at Hexaware?"
+# question = "What is the meal allowance for employees at Hexaware?"
+question = "What is the leave policy at Hexaware?"
 
 # Direct LLM call (no grounding)
 response = client.chat.completions.create(

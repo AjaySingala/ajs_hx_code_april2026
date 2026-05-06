@@ -1,4 +1,4 @@
-# Prompt as Product” (Template + Variables).
+# Prompt as Product (Template + Variables).
 
 # Set env vars from config.py.
 import sys
@@ -63,6 +63,12 @@ scenarios = [
         "issue": "Product defect",
         "tone": "Highly empathetic",
         "resolution": "Full refund + replacement"
+    },
+    {
+        "role": "IT Support executive",
+        "issue": "Cannot login",
+        "tone": "Professional",
+        "resolution": "Login will work in 30 minutes"
     }
 ]
 

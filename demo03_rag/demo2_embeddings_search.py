@@ -49,8 +49,10 @@ def similarity(a, b):
     return sum(x*y for x, y in zip(a, b))
 
 # User query.
-# query = "What is the meal allowance?"
-query = "When should travel claims be submitted?"
+query = "What is the meal allowance?"
+# query = "When should travel claims be submitted?"
+# query = "What is the meal allowance for employees at Hexaware?"
+# query = "What is the leave policy at Hexaware?"
 
 # Embed query.
 print(f"Embed query...")

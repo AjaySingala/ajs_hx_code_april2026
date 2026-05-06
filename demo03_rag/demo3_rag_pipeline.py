@@ -48,8 +48,11 @@ def similarity(a, b):
     return sum(x*y for x, y in zip(a, b))
 
 # Query
-# query = "What is the meal allowance for employees?"
-query = "What is the internet reimbursement policy?"
+query = "What is the meal allowance?"
+# query = "When should travel claims be submitted?"
+# query = "What is the meal allowance for employees at Hexaware?"
+# query = "What is the leave policy at Hexaware?"
+# query = "What is the internet reimbursement policy?"
 
 # Embed query.
 print(f"\n Embed query...")
@@ -76,6 +79,13 @@ Context:
 Question:
 {query}
 """
+# augmented_prompt = f"""
+# Answer the question.
+
+# Question:
+# {query}
+# """
+
 
 # Call LLM with grounded context.
 print(f"\n Call LLM with grounded context...")

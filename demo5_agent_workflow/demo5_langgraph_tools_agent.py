@@ -150,7 +150,9 @@ class AgentState(TypedDict):
 def summarize_node(state: AgentState):
     print(f"\n summarize_node()...")
     # Step 1: summarize input
+    # Logic
     result = summarize_tool.invoke(state["input"])
+    # Logic
     print("\n🔹 Summary:\n", result)
     return {"summary": result}
 
@@ -175,7 +177,7 @@ def human_approval_node(state: AgentState):
     print(f"\n human_approval_node()...")
     # Human-in-the-loop decision point
     print("\n🤖 Proposed Actions:\n", state["actions"])
-
+    foo()
     decision = input("\n👉 Approve? (yes/no): ").strip().lower()
 
     return {"approved": decision}
@@ -192,9 +194,13 @@ def approval_router(state: AgentState):
     # If not approved → restart from summarize
     return "retry"
 
+# foo() is not a node because it is not identified/defined in the graph.
+def foo():
+    # does something
+    pass
 
 # ===== BUILD GRAPH =====
-
+# Orchestrator.
 graph = StateGraph(AgentState)
 
 # Add nodes

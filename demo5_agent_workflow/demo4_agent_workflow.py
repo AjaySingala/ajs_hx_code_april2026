@@ -27,10 +27,20 @@ client = AzureOpenAI(
 deployment = os.getenv("AZURE_OPENAI_DEPLOYMENT")
 
 # ===== TOOL FUNCTIONS (Agent capabilities) =====
+# # Define a d7ummy tool:
+# def fetch_data_from_crm():
+#     # Call an API to connect and fetch data from the CRM.
+#     # Return that data (maybe after some processing/filtering).
+#     return data
 
 def summarize(text):
     print("\n summarize()...")
     # Tool 1: Summarization
+
+    # # Connect to a CRM to fetch some specific Customer data.
+    # # Use a tool to connect to the CRM to get this data.
+    # crm_data = fetch_data_from_crm() 
+
     return client.chat.completions.create(
         model=deployment,
         messages=[
@@ -74,7 +84,7 @@ def planner(user_input):
 
 
 # ===== EXECUTOR (runs steps one-by-one) =====
-
+# Orchestertor.
 def executor(plan, input_text):
     print("\n exectutor()...")
     context = input_text
